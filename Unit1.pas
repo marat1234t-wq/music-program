@@ -10,18 +10,22 @@ uses System.IOutils,
 type
    TForm1 = class(TForm)
     mpMusic: TMediaPlayer;
-    btExit: TButton;
     btLoad: TButton;
     btPlay: TButton;
-    btPause: TButton;
-    btStop: TButton;
     Image1: TImage;
+    lbStatus: TLabel;
+    Button1: TButton;
+    Button2: TButton;
+    Label1: TLabel;
+    Label2: TLabel;
+    Button3: TButton;
     procedure btExitClick(Sender: TObject);
     procedure btLoadClick(Sender: TObject);
     procedure btPlayClick(Sender: TObject);
     procedure btPauseClick(Sender: TObject);
     procedure btStopClick(Sender: TObject);
     procedure FormCreate(Sender: TObject);
+    procedure lbStatusClick(Sender: TObject);
    private
       { Private declarations }
    public
@@ -73,6 +77,10 @@ end;
 procedure TForm1.FormCreate(Sender: TObject);
 begin
 list:=tstringlist.create;
+end;
+
+procedure TForm1.lbStatusClick(Sender: TObject);
+be
 end;
 
 procedure TForm1.btPauseClick(Sender: TObject);

@@ -2,49 +2,44 @@ object Form1: TForm1
   Left = 0
   Top = 0
   Caption = 'Form1'
-  ClientHeight = 288
-  ClientWidth = 221
+  ClientHeight = 361
+  ClientWidth = 283
   FormFactor.Width = 320
   FormFactor.Height = 480
   FormFactor.Devices = [Desktop]
   OnCreate = FormCreate
   DesignerMasterStyle = 0
-  object btExit: TButton
-    StyledSettings = []
-    Position.X = 112.00000000000000000
-    Position.Y = 188.00000000000000000
-    Size.Width = 104.00000000000000000
-    Size.Height = 47.00000000000000000
-    Size.PlatformDefault = False
-    TabOrder = 1
-    Text = #1047#1072#1082#1088#1099#1090#1100' '
-    TextSettings.Font.Family = 'Sitka Text'
-    TextSettings.Font.Size = 16.00000000000000000
-    TextSettings.Font.StyleExt = {00070000000200000004000000}
-    TextSettings.FontColor = claDarkorchid
-    OnClick = btExitClick
-  end
   object btLoad: TButton
     StyledSettings = []
-    Position.Y = 242.00000000000000000
-    Size.Width = 104.00000000000000000
-    Size.Height = 48.00000000000000000
+    Position.X = 209.00000000000000000
+    Position.Y = 241.00000000000000000
+    Size.Width = 41.00000000000000000
+    Size.Height = 40.00000000000000000
     Size.PlatformDefault = False
-    TabOrder = 2
+    StyleLookup = 'addtoolbutton'
+    TabOrder = 1
     Text = #1047#1072#1075#1088#1091#1079#1080#1090#1100
     TextSettings.Font.Family = 'Sitka Text'
     TextSettings.Font.Size = 16.00000000000000000
     TextSettings.Font.StyleExt = {00070000000200000004000000}
     TextSettings.FontColor = claBlue
     OnClick = btLoadClick
+    object Button3: TButton
+      Position.X = -188.00000000000000000
+      Position.Y = 8.00000000000000000
+      TabOrder = 131
+      Text = 'Button3'
+    end
   end
   object btPlay: TButton
     StyledSettings = []
-    Position.Y = 188.00000000000000000
-    Size.Width = 104.00000000000000000
-    Size.Height = 46.00000000000000000
+    Position.X = 109.00000000000000000
+    Position.Y = 305.00000000000000000
+    Size.Width = 65.00000000000000000
+    Size.Height = 63.00000000000000000
     Size.PlatformDefault = False
-    TabOrder = 3
+    StyleLookup = 'pausetoolbuttonbordered'
+    TabOrder = 2
     Text = #1048#1075#1088#1072#1090#1100
     TextSettings.Font.Family = 'Sitka Text'
     TextSettings.Font.Size = 16.00000000000000000
@@ -52,46 +47,65 @@ object Form1: TForm1
     TextSettings.FontColor = claCrimson
     OnClick = btPlayClick
   end
-  object btPause: TButton
-    StyledSettings = []
-    Position.X = 112.00000000000000000
-    Position.Y = 134.00000000000000000
-    Size.Width = 104.00000000000000000
-    Size.Height = 46.00000000000000000
-    Size.PlatformDefault = False
-    TabOrder = 5
-    Text = #1055#1072#1091#1079#1072
-    TextSettings.Font.Family = 'Sitka Text'
-    TextSettings.Font.Size = 16.00000000000000000
-    TextSettings.Font.StyleExt = {00070000000100000004000000}
-    TextSettings.FontColor = claCoral
-    OnClick = btPauseClick
-  end
   object mpMusic: TMediaPlayer
     FileName = '5. '#1041#1083#1077#1089#1090#1103#1097#1080#1077'. '#1053#1086#1074#1086#1075#1086#1076#1085#1103#1103' '#1087#1077#1089#1085#1103' ('#1084#1080#1085#1091#1089').mp3'
     Left = 416
     Top = 168
   end
-  object btStop: TButton
-    StyledSettings = []
-    Position.Y = 134.00000000000000000
-    Size.Width = 104.00000000000000000
-    Size.Height = 46.00000000000000000
-    Size.PlatformDefault = False
-    TabOrder = 4
-    Text = #1057#1090#1086#1087
-    TextSettings.Font.Family = 'Sitka Text'
-    TextSettings.Font.Size = 16.00000000000000000
-    TextSettings.Font.StyleExt = {00070000000100000004000000}
-    TextSettings.FontColor = claDarkblue
-    OnClick = btStopClick
-  end
   object Image1: TImage
     MultiResBitmap = <
       item
       end>
-    Size.Width = 216.00000000000000000
-    Size.Height = 126.00000000000000000
+    Position.X = 38.00000000000000000
+    Position.Y = 32.00000000000000000
+    Size.Width = 211.00000000000000000
+    Size.Height = 177.00000000000000000
     Size.PlatformDefault = False
+  end
+  object lbStatus: TLabel
+    StyledSettings = [FontColor]
+    Position.X = 51.00000000000000000
+    Position.Y = -16.00000000000000000
+    Size.Width = 181.00000000000000000
+    Size.Height = 49.00000000000000000
+    Size.PlatformDefault = False
+    TextSettings.Font.Family = 'Calibri'
+    TextSettings.Font.Size = 28.00000000000000000
+    TextSettings.Font.StyleExt = {00020000000000000004000000}
+    Text = 'Now playing'
+    TabOrder = 5
+    OnClick = lbStatusClick
+  end
+  object Button1: TButton
+    Position.X = 187.00000000000000000
+    Position.Y = 327.00000000000000000
+    Size.Width = 63.00000000000000000
+    Size.Height = 22.00000000000000000
+    Size.PlatformDefault = False
+    StyleLookup = 'nexttoolbutton'
+    TabOrder = 6
+    Text = 'Button1'
+  end
+  object Button2: TButton
+    Position.X = 21.00000000000000000
+    Position.Y = 327.00000000000000000
+    StyleLookup = 'priortoolbutton'
+    TabOrder = 7
+    Text = 'Button2'
+  end
+  object Label1: TLabel
+    Position.X = 8.00000000000000000
+    Position.Y = 163.00000000000000000
+    Size.Width = 176.00000000000000000
+    Size.Height = 15.00000000000000000
+    Size.PlatformDefault = False
+    Text = 'Label1'
+    TabOrder = 8
+  end
+  object Label2: TLabel
+    Position.X = 257.00000000000000000
+    Position.Y = 161.00000000000000000
+    Text = 'Label2'
+    TabOrder = 9
   end
 end
